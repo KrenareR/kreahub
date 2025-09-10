@@ -1,0 +1,1284 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KREAHUB - Creative Digital Solutions</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="shortcut icon" type="image/png" href="assets/favicon.png">
+    <link rel="apple-touch-icon" href="assets/favicon.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="assets/styles.css" rel="stylesheet">
+</head>
+
+<body class="bg-dark text-white font-sans overflow-x-hidden"> <!-- Enhanced Navigation -->
+    <nav id="navbar"
+        class="fixed top-0 w-full z-50 bg-dark/90 backdrop-blur-md border-b border-gray-800 transition-all duration-300">
+        <!-- Scroll Progress Bar -->
+        <div class="scroll-progress" id="scroll-progress"></div>
+
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo with enhanced animation -->
+                <a href="#" class="text-2xl font-bold gradient-text animate-fadeInUp logo-container">
+                    <img src="assets/kreahub-logo.svg" alt="KREAHUB Logo"
+                        class="h-16 hover:scale-105 transition-transform duration-300">
+                </a>
+
+                <!-- Enhanced Desktop Menu -->
+                <div class="hidden md:flex space-x-2">
+                    <a href="#home" class="nav-link active" data-section="home">
+                        <span class="relative z-10">Home</span>
+                    </a>
+                    <a href="#services" class="nav-link" data-section="services">
+                        <span class="relative z-10">Services</span>
+                    </a>
+                    <a href="#about" class="nav-link" data-section="about">
+                        <span class="relative z-10">About</span>
+                    </a>
+                    <a href="#portfolio" class="nav-link" data-section="portfolio">
+                        <span class="relative z-10">Portfolio</span>
+                    </a>
+                    <a href="#contact" class="nav-link" data-section="contact">
+                        <span class="relative z-10">Contact</span>
+                    </a>
+                </div>
+
+                <!-- Enhanced Mobile Menu Button -->
+                <button class="md:hidden text-white focus:outline-none hamburger" id="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div> <!-- Enhanced Mobile Menu -->
+        <div class="mobile-menu fixed top-0 left-0 w-full z-40 md:hidden" id="mobile-menu">
+            <div class="bg-dark/95 backdrop-blur-md border-b border-gray-800 pt-6 pb-6">
+                <div class="container mx-auto px-6">
+                    <!-- Close Button -->
+                    <div class="flex justify-end mb-4">
+                        <button class="text-white hover:text-primary focus:outline-none transition-colors duration-300"
+                            id="mobile-menu-close">
+                            <i class="fas fa-times text-2xl"></i>
+                        </button>
+                    </div>
+
+                    <div class="flex flex-col space-y-2">
+                        <a href="#home"
+                            class="mobile-nav-link nav-link text-white hover:text-primary transition-colors duration-300"
+                            data-section="home">
+                            <span class="relative z-10">Home</span>
+                        </a>
+                        <a href="#services"
+                            class="mobile-nav-link nav-link text-white hover:text-primary transition-colors duration-300"
+                            data-section="services">
+                            <span class="relative z-10">Services</span>
+                        </a>
+                        <a href="#about"
+                            class="mobile-nav-link nav-link text-white hover:text-primary transition-colors duration-300"
+                            data-section="about">
+                            <span class="relative z-10">About</span>
+                        </a>
+                        <a href="#portfolio"
+                            class="mobile-nav-link nav-link text-white hover:text-primary transition-colors duration-300"
+                            data-section="portfolio">
+                            <span class="relative z-10">Portfolio</span>
+                        </a>
+                        <a href="#contact"
+                            class="mobile-nav-link nav-link text-white hover:text-primary transition-colors duration-300"
+                            data-section="contact">
+                            <span class="relative z-10">Contact</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative overflow-hidden">
+        <!-- Dark overlay for better text contrast -->
+        <div class="absolute inset-0 bg-black/30 z-5"></div>
+
+        <!-- Animated Background Elements -->
+        <div class="absolute inset-0 overflow-hidden">
+            <!-- Morphing Blobs -->
+            <div class="absolute top-20 left-10 w-72 h-72 bg-primary/10 blur-3xl animate-morphBlob"></div>
+            <div class="absolute bottom-20 right-10 w-96 h-96 bg-primary/5 blur-3xl animate-float"
+                style="animation-delay: -1s;"></div>
+            <div class="absolute top-1/2 left-1/2 w-64 h-64 bg-primary/8 blur-3xl animate-floatReverse"
+                style="animation-delay: -2s;"></div>
+
+            <!-- Floating Particles -->
+            <div class="absolute top-32 left-1/4 w-4 h-4 bg-primary/30 rounded-full animate-particle"></div>
+            <div class="absolute top-48 right-1/4 w-3 h-3 bg-primary/20 rounded-full animate-particle"
+                style="animation-delay: -2s;"></div>
+            <div class="absolute top-64 left-1/3 w-2 h-2 bg-primary/40 rounded-full animate-particle"
+                style="animation-delay: -4s;"></div>
+            <div class="absolute top-80 right-1/3 w-5 h-5 bg-primary/25 rounded-full animate-particle"
+                style="animation-delay: -1s;"></div>
+            <div class="absolute top-96 left-2/3 w-3 h-3 bg-primary/35 rounded-full animate-particle"
+                style="animation-delay: -3s;"></div>
+
+            <!-- Wave Elements -->
+            <div class="absolute bottom-0 left-0 w-full h-32 opacity-10">
+                <svg class="w-full h-full" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                    <path
+                        d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z"
+                        opacity=".25" fill="#f55d11"></path>
+                    <path
+                        d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z"
+                        opacity=".5" fill="#f55d11"></path>
+                    <path
+                        d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z"
+                        fill="#f55d11"></path>
+                </svg>
+            </div>
+        </div>
+
+        <!-- Interactive Cursor Follow Element -->
+        <!-- <div id="cursor-follower" -->
+        <!-- class="fixed w-6 h-6 bg-primary border-2 border-primary/50 rounded-full pointer-events-none z-30 transition-all duration-300 ease-out shadow-lg shadow-primary/50"> -->
+        <!-- </div> -->
+
+        <div class="container mx-auto px-6 text-center relative z-10">
+            <div class="max-w-4xl mx-auto">
+
+                <!-- Main Headline with Enhanced Animation -->
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                    <span
+                        class="block animate-slideInLeft hover:scale-105 transition-transform duration-300 text-white drop-shadow-2xl">Give
+                        your business</span>
+                    <span class="block typing-text gradient-text inline-block drop-shadow-2xl"
+                        style="animation-delay: 1s;">the digital presence</span>
+                    <span
+                        class="block animate-slideInLeft hover:scale-105 transition-transform duration-300 text-white drop-shadow-2xl"
+                        style="animation-delay: 2s;">it deserves</span>
+                </h1>
+
+                <!-- Animated Subtitle -->
+                <!-- <div class="mb-8 animate-fadeInUp" style="animation-delay: 3s;"> -->
+                <!-- <p -->
+                <!-- class="text-xl md:text-2xl text-white mb-4 hover:text-gray-200 transition-colors duration-300 drop-shadow-lg"> -->
+                <!-- Creativity is intelligence having fun. -->
+                <!-- </p> -->
+                <!-- <p class="text-lg text-primary font-semibold animate-pulse drop-shadow-lg"> -->
+                <!-- — ALBERT EINSTEIN -->
+                <!-- </p> -->
+                <!-- </div> -->
+
+                <!-- Interactive Feature Cards -->
+                <div class="grid md:grid-cols-3 gap-6 mb-12 animate-fadeInUp" style="animation-delay: 3.5s;">
+                    <div
+                        class="bg-gray-800/80 backdrop-blur-sm p-4 rounded-2xl border border-gray-600 hover:border-primary transition-all duration-300 hover:scale-105 hover:bg-gray-700/80 group cursor-pointer shadow-lg">
+                        <i
+                            class="fas fa-rocket text-primary text-2xl mb-2 group-hover:animate-bounce drop-shadow-lg"></i>
+                        <h3 class="font-semibold text-white">Fast Development</h3>
+                        <p class="text-sm text-gray-300">Rapid prototyping</p>
+                    </div>
+                    <div
+                        class="bg-gray-800/80 backdrop-blur-sm p-4 rounded-2xl border border-gray-600 hover:border-primary transition-all duration-300 hover:scale-105 hover:bg-gray-700/80 group cursor-pointer shadow-lg">
+                        <i
+                            class="fas fa-shield-alt text-primary text-2xl mb-2 group-hover:animate-pulse drop-shadow-lg"></i>
+                        <h3 class="font-semibold text-white">Secure Solutions</h3>
+                        <p class="text-sm text-gray-300">Enterprise grade</p>
+                    </div>
+                    <div
+                        class="bg-gray-800/80 backdrop-blur-sm p-4 rounded-2xl border border-gray-600 hover:border-primary transition-all duration-300 hover:scale-105 hover:bg-gray-700/80 group cursor-pointer shadow-lg">
+                        <i
+                            class="fas fa-chart-line text-primary text-2xl mb-2 group-hover:animate-spin drop-shadow-lg"></i>
+                        <h3 class="font-semibold text-white">Growth Focused</h3>
+                        <p class="text-sm text-gray-300">Scalable architecture</p>
+                    </div>
+                </div>
+
+                <!-- Enhanced CTA Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 justify-center animate-fadeInUp"
+                    style="animation-delay: 4s;">
+                    <button id="get-started-btn"
+                        onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})"
+                        class="btn-primary bg-primary hover:bg-orange-600 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 hover:scale-110 animate-pulse-orange group relative overflow-hidden">
+                        <span class="relative z-10 flex items-center justify-center">
+                            <i class="fas fa-play mr-2 group-hover:animate-spin"></i>
+                            Get Started
+                        </span>
+                        <div
+                            class="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000">
+                        </div>
+                    </button>
+                    <button id="learn-more-btn"
+                        onclick="document.getElementById('services').scrollIntoView({behavior: 'smooth'})"
+                        class="border-2 border-primary text-primary hover:bg-primary hover:text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 hover:scale-110 group relative overflow-hidden">
+                        <span class="relative z-10 flex items-center justify-center">
+                            <i
+                                class="fas fa-arrow-right mr-2 group-hover:translate-x-1 transition-transform duration-300"></i>
+                            Learn More
+                        </span>
+                    </button>
+                </div>
+
+                <!-- Interactive Stats Counter -->
+                <div class="grid grid-cols-3 gap-8 mt-14 animate-fadeInUp absolute w-100 left-0 right-0"
+                    style="animation-delay: 4.5s;">
+                    <div class="text-center hover:scale-110 transition-transform duration-300 cursor-pointer">
+                        <div class="text-3xl font-bold text-primary mb-1 live-counter drop-shadow-lg" data-target="15">
+                            0</div>
+                        <div class="text-sm text-white drop-shadow-md">Projects</div>
+                    </div>
+                    <div class="text-center hover:scale-110 transition-transform duration-300 cursor-pointer">
+                        <div class="text-3xl font-bold text-primary mb-1 live-counter drop-shadow-lg" data-target="6">
+                            0
+                        </div>
+                        <div class="text-sm text-white drop-shadow-md">Clients</div>
+                    </div>
+                    <div class="text-center hover:scale-110 transition-transform duration-300 cursor-pointer">
+                        <div class="text-3xl font-bold text-primary mb-1 live-counter drop-shadow-lg" data-target="2">0
+                        </div>
+                        <div class="text-sm text-white drop-shadow-md">Years</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 fade-in-section">
+                <span class="text-primary font-semibold text-lg">01</span>
+                <h2
+                    class="text-4xl md:text-5xl font-bold mb-6 hover:text-primary transition-colors duration-300 cursor-pointer">
+                    Services
+                </h2>
+                <h3 class="text-2xl font-bold mb-6 relative">
+                    <span class="relative z-10">We provide cutting-edge digital solutions to transform your
+                        business</span>
+                </h3>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Digital Service -->
+                <div
+                    class="service-card bg-gray-800 p-8 rounded-2xl border border-gray-700 hover:border-primary fade-in-section">
+                    <div
+                        class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center mb-6 animate-rotateIn">
+                        <i class="fas fa-laptop-code text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-primary">Digital</h3>
+                    <h4 class="text-lg font-semibold mb-4">When your company needs innovation</h4>
+                    <p class="text-gray-300 leading-relaxed">
+                        Transform your digital presence with cutting-edge web technologies, responsive design, and
+                        user-centric approaches that drive engagement and conversion.
+                    </p>
+                </div>
+
+                <!-- Marketing Service -->
+                <div class="service-card bg-gray-800 p-8 rounded-2xl border border-gray-700 hover:border-primary fade-in-section"
+                    style="animation-delay: 0.2s;">
+                    <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center mb-6 animate-rotateIn"
+                        style="animation-delay: 0.2s;">
+                        <i class="fas fa-bullhorn text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-primary">Marketing</h3>
+                    <h4 class="text-lg font-semibold mb-4">When your company needs growth</h4>
+                    <p class="text-gray-300 leading-relaxed">
+                        Amplify your brand reach with strategic digital marketing campaigns, SEO optimization, and
+                        data-driven approaches that deliver measurable results.
+                    </p>
+                </div>
+
+                <!-- Creative Service -->
+                <div class="service-card bg-gray-800 p-8 rounded-2xl border border-gray-700 hover:border-primary fade-in-section"
+                    style="animation-delay: 0.4s;">
+                    <div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center mb-6 animate-rotateIn"
+                        style="animation-delay: 0.4s;">
+                        <i class="fas fa-palette text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-primary">Creative</h3>
+                    <h4 class="text-lg font-semibold mb-4">When your company needs distinction</h4>
+                    <p class="text-gray-300 leading-relaxed">
+                        Stand out from the competition with compelling visual designs, brand identity, and creative
+                        solutions that capture your audience's attention.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-dark relative overflow-hidden">
+        <!-- Floating Background Elements -->
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute top-10 left-10 w-40 h-40 bg-primary/5 rounded-full blur-2xl animate-float"></div>
+            <div class="absolute bottom-10 right-10 w-60 h-60 bg-primary/3 rounded-full blur-3xl animate-floatReverse">
+            </div>
+            <div class="absolute top-1/2 left-1/4 w-32 h-32 bg-primary/4 rounded-full blur-2xl animate-morphBlob"></div>
+
+            <!-- Animated Dots Pattern -->
+            <div class="absolute top-20 right-20 grid grid-cols-3 gap-2 opacity-20">
+                <div class="w-2 h-2 bg-primary rounded-full animate-pulse"></div>
+                <div class="w-2 h-2 bg-primary rounded-full animate-pulse" style="animation-delay: 0.2s;"></div>
+                <div class="w-2 h-2 bg-primary rounded-full animate-pulse" style="animation-delay: 0.4s;"></div>
+                <div class="w-2 h-2 bg-primary rounded-full animate-pulse" style="animation-delay: 0.6s;"></div>
+                <div class="w-2 h-2 bg-primary rounded-full animate-pulse" style="animation-delay: 0.8s;"></div>
+                <div class="w-2 h-2 bg-primary rounded-full animate-pulse" style="animation-delay: 1s;"></div>
+            </div>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Left Content -->
+                <div class="fade-in-section">
+                    <div class="relative">
+                        <!-- Animated Number Badge -->
+                        <span class="text-primary font-semibold text-lg">02</span>
+                        <h2
+                            class="text-4xl md:text-5xl font-bold mb-6 hover:text-primary transition-colors duration-300 cursor-pointer">
+                            About Us
+                        </h2>
+                        <h3 class="text-2xl font-bold mb-6 relative">
+                            <span class="relative z-10">Who we are</span>
+                        </h3>
+
+                        <!-- Interactive Highlight Text -->
+                        <div class="relative mb-6 group cursor-pointer">
+                            <h4 class="text-xl text-primary mb-6 font-semibold relative">
+                                <span class="relative z-10">We are the decisive factor behind your success</span>
+                                <div
+                                    class="absolute inset-0 bg-primary/10 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -m-2 p-2">
+                                </div>
+                            </h4>
+                        </div>
+
+                        <div class="mb-8">
+                            <p class="text-gray-300 leading-relaxed">
+                                At KREAHUB, we specialize in developing cutting-edge web solutions tailored to
+                                businesses of all sizes. Our projects span across multiple industries, integrating the
+                                latest technologies to deliver seamless user experiences. We believe that creativity
+                                combined with technical expertise creates digital solutions that not only meet but
+                                exceed expectations.
+                            </p>
+                        </div>
+
+                        <!-- Interactive Skills Bar -->
+                        <div class="mb-8 space-y-4">
+                            <div class="skill-item group cursor-pointer">
+                                <div class="flex justify-between mb-2">
+                                    <span
+                                        class="text-sm font-semibold text-white group-hover:text-primary transition-colors duration-300">Web
+                                        Development</span>
+                                    <span class="text-sm text-primary skill-percentage">95%</span>
+                                </div>
+                                <div class="w-full bg-gray-700 rounded-full h-2 overflow-hidden">
+                                    <div class="skill-bar bg-primary h-2 rounded-full" data-width="95%"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-item group cursor-pointer">
+                                <div class="flex justify-between mb-2">
+                                    <span
+                                        class="text-sm font-semibold text-white group-hover:text-primary transition-colors duration-300">UI/UX
+                                        Design</span>
+                                    <span class="text-sm text-primary skill-percentage">90%</span>
+                                </div>
+                                <div class="w-full bg-gray-700 rounded-full h-2 overflow-hidden">
+                                    <div class="skill-bar bg-primary h-2 rounded-full" data-width="90%"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-item group cursor-pointer">
+                                <div class="flex justify-between mb-2">
+                                    <span
+                                        class="text-sm font-semibold text-white group-hover:text-primary transition-colors duration-300">Digital
+                                        Marketing</span>
+                                    <span class="text-sm text-primary skill-percentage">85%</span>
+                                </div>
+                                <div class="w-full bg-gray-700 rounded-full h-2 overflow-hidden">
+                                    <div class="skill-bar bg-primary h-2 rounded-full" data-width="85%"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Enhanced CTA Button -->
+                        <button
+                            class="btn-primary bg-primary hover:bg-orange-600 text-white px-8 py-2 rounded-full font-semibold transition-all duration-300 hover:scale-105 group relative overflow-hidden"
+                            onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+                            <span class="relative z-10 flex items-center">
+
+                                <i
+                                    class="fas fa-arrow-right mr-2 group-hover:translate-x-1 transition-transform duration-300"></i>
+                                Contact Us
+                            </span>
+                            <div
+                                class="absolute inset-0 bg-white/10 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left">
+                            </div>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Content - Enhanced Interactive Stats -->
+                <div class="fade-in-section" style="animation-delay: 0.3s;">
+                    <!-- Main Stats Grid -->
+                    <div class="grid grid-cols-2 gap-6 mb-8">
+                        <div
+                            class="stat-card bg-gray-800/80 backdrop-blur-sm p-6 rounded-2xl text-center hover:bg-gray-700/80 transition-all duration-300 hover:scale-105  group cursor-pointer border border-gray-700 hover:border-primary relative overflow-hidden">
+                            <!-- Animated Background -->
+                            <div
+                                class="absolute inset-0 bg-gradient-to-r from-primary/5 to-orange-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            </div>
+                            <div class="relative z-10">
+                                <div class="text-4xl font-bold text-primary mb-2 counter drop-shadow-lg"
+                                    data-target="15">0</div>
+                                <div class="text-gray-300 group-hover:text-white transition-colors duration-300">
+                                    Projects Completed</div>
+                            </div>
+                        </div>
+
+                        <div class="stat-card bg-gray-800/80 backdrop-blur-sm p-6 rounded-2xl text-center hover:bg-gray-700/80 transition-all duration-300 hover:scale-105  group cursor-pointer border border-gray-700 hover:border-primary relative overflow-hidden"
+                            style="animation-delay: 0.1s;">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-r from-primary/5 to-orange-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            </div>
+                            <div class="relative z-10">
+                                <div class="text-4xl font-bold text-primary mb-2 counter drop-shadow-lg"
+                                    data-target="6">0</div>
+                                <div class="text-gray-300 group-hover:text-white transition-colors duration-300">Happy
+                                    Clients</div>
+                            </div>
+                        </div>
+
+                        <div class="stat-card bg-gray-800/80 backdrop-blur-sm p-6 rounded-2xl text-center hover:bg-gray-700/80 transition-all duration-300 hover:scale-105  group cursor-pointer border border-gray-700 hover:border-primary relative overflow-hidden"
+                            style="animation-delay: 0.2s;">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-r from-primary/5 to-orange-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            </div>
+                            <div class="relative z-10">
+                                <div class="text-4xl font-bold text-primary mb-2 counter drop-shadow-lg"
+                                    data-target="2">0</div>
+                                <div class="text-gray-300 group-hover:text-white transition-colors duration-300">Years
+                                    Experience</div>
+                            </div>
+                        </div>
+
+                        <div class="stat-card bg-gray-800/80 backdrop-blur-sm p-6 rounded-2xl text-center hover:bg-gray-700/80 transition-all duration-300 hover:scale-105  group cursor-pointer border border-gray-700 hover:border-primary relative overflow-hidden"
+                            style="animation-delay: 0.3s;">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-r from-primary/5 to-orange-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            </div>
+                            <div class="relative z-10">
+                                <div class="text-4xl font-bold text-primary mb-2 counter drop-shadow-lg"
+                                    data-target="24">0</div>
+                                <div class="text-gray-300 group-hover:text-white transition-colors duration-300">24/7
+                                    Support</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Timeline -->
+                    <div
+                        class="bg-gray-800/50 backdrop-blur-sm rounded-2xl p-6 border border-gray-700 hover:border-primary transition-all duration-300 group">
+                        <h4
+                            class="text-lg font-semibold text-white mb-4 group-hover:text-primary transition-colors duration-300">
+                            Our Journey</h4>
+                        <div class="space-y-4">
+                            <div
+                                class="timeline-item flex items-center space-x-4 cursor-pointer hover:bg-gray-700/30 rounded-lg p-2 transition-all duration-300 group/item">
+                                <div
+                                    class="w-3 h-3 bg-primary rounded-full animate-pulse group-hover/item:animate-ping">
+                                </div>
+                                <div>
+                                    <div class="text-sm font-semibold text-white">2023 - Founded</div>
+                                    <div class="text-xs text-gray-400">Started our journey</div>
+                                </div>
+                            </div>
+                            <div
+                                class="timeline-item flex items-center space-x-4 cursor-pointer hover:bg-gray-700/30 rounded-lg p-2 transition-all duration-300 group/item">
+                                <div class="w-3 h-3 bg-primary rounded-full animate-pulse group-hover/item:animate-ping"
+                                    style="animation-delay: 0.2s;"></div>
+                                <div>
+                                    <div class="text-sm font-semibold text-white">2024 - Growth</div>
+                                    <div class="text-xs text-gray-400">Expanded our team</div>
+                                </div>
+                            </div>
+                            <div
+                                class="timeline-item flex items-center space-x-4 cursor-pointer hover:bg-gray-700/30 rounded-lg p-2 transition-all duration-300 group/item">
+                                <div class="w-3 h-3 bg-primary rounded-full animate-pulse group-hover/item:animate-ping"
+                                    style="animation-delay: 0.4s;"></div>
+                                <div>
+                                    <div class="text-sm font-semibold text-white">2025 - Innovation</div>
+                                    <div class="text-xs text-gray-400">Leading the industry</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section - Sticky Full Page Slides -->
+    <section id="portfolio" class="relative">
+        <!-- Portfolio Header - Fixed -->
+        <div class="bg-gray-900/95 backdrop-blur-md border-b border-gray-800 py-6">
+            <div class="container mx-auto px-6">
+                <div class="text-center">
+                    <span class="text-primary font-semibold text-lg">03</span>
+                    <h2
+                        class="text-4xl md:text-5xl font-bold mb-6 hover:text-primary transition-colors duration-300 cursor-pointer">
+                        Portfolio
+                    </h2>
+                    <h3 class="text-2xl font-bold mb-6 relative">
+                        <span class="relative z-10">Scroll to explore our projects</span>
+                    </h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="relative">
+            <div
+                class="sticky top-0 h-screen flex flex-col items-center justify-center bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900">
+
+                <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center relative z-10">
+                    <!-- Project Preview -->
+                    <div class="project-preview group cursor-pointer">
+                        <div
+                            class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary to-orange-600 p-8 transform group-hover:scale-105 transition-all duration-500 shadow-2xl hover:shadow-primary/30">
+                            <img src="assets/ak-roof.png" />
+                        </div>
+                    </div>
+
+                    <!-- Project Details -->
+                    <div class="project-details space-y-6">
+                        <div class="space-y-4">
+                            <div
+                                class="inline-block px-4 py-2 bg-primary/20 text-primary rounded-full text-sm font-semibold">
+                                Branding & Website
+                            </div>
+                            <h3 class="text-4xl md:text-5xl font-bold text-white leading-tight">
+                                AK Roofing
+                                <span class="block text-primary"> & Gutters</span>
+                            </h3>
+                            <p class="text-xl text-gray-300 leading-relaxed">
+                                Professional roofing and gutter services website featuring service showcases, project
+                                galleries,
+                                customer testimonials, and easy appointment booking system for residential and
+                                commercial clients.
+                            </p>
+                        </div>
+
+                        <!-- Tech Stack -->
+                        <!-- <div class="space-y-3"> -->
+                        <!-- <h4 class="text-lg font-semibold text-white">Technologies Used:</h4> -->
+                        <!-- <div class="flex flex-wrap gap-3"> -->
+                        <!-- <span -->
+                        <!-- class="px-4 py-2 bg-blue-500/20 text-blue-400 rounded-full text-sm border border-blue-500/30 hover:bg-blue-500/30 transition-colors duration-300 cursor-pointer">React</span> -->
+                        <!-- <span -->
+                        <!-- class="px-4 py-2 bg-purple-500/20 text-purple-400 rounded-full text-sm border border-purple-500/30 hover:bg-purple-500/30 transition-colors duration-300 cursor-pointer">.NET</span> -->
+                        <!-- <span -->
+                        <!-- class="px-4 py-2 bg-purple-500/20 text-purple-400 rounded-full text-sm border border-purple-500/30 hover:bg-purple-500/30 transition-colors duration-300 cursor-pointer">MongoDB</span> -->
+                        <!-- <span -->
+                        <!-- class="px-4 py-2 bg-yellow-500/20 text-yellow-400 rounded-full text-sm border border-yellow-500/30 hover:bg-yellow-500/30 transition-colors duration-300 cursor-pointer">Stripe</span> -->
+                        <!-- </div> -->
+                        <!-- </div> -->
+
+                        <!-- Project Stats -->
+                        <!-- <div class="grid grid-cols-3 gap-6 py-6"> -->
+                        <!-- <div class="text-center"> -->
+                        <!-- <div class="text-2xl font-bold text-primary">95%</div> -->
+                        <!-- <div class="text-sm text-gray-400">Performance</div> -->
+                        <!-- </div> -->
+                        <!-- <div class="text-center"> -->
+                        <!-- <div class="text-2xl font-bold text-primary">4.9★</div> -->
+                        <!-- <div class="text-sm text-gray-400">User Rating</div> -->
+                        <!-- </div> -->
+                        <!-- <div class="text-center"> -->
+                        <!-- <div class="text-2xl font-bold text-primary">2024</div> -->
+                        <!-- <div class="text-sm text-gray-400">Completed</div> -->
+                        <!-- </div> -->
+                        <!-- </div> -->
+
+                        <!-- Action Buttons -->
+                        <div class="flex space-x-4">
+                            <button onclick="window.open('https://akroof.com/', '_blank')"
+                                class="px-8 py-3 bg-primary hover:bg-orange-600 text-white rounded-full font-semibold transition-all duration-300 hover:scale-105 flex items-center space-x-2 group">
+                                <i
+                                    class="fas fa-external-link-alt group-hover:translate-x-1 transition-transform duration-300"></i>
+                                <span>View Live</span>
+                            </button>
+                            <!-- <button -->
+                            <!-- class="px-8 py-3 border-2 border-primary text-primary hover:bg-primary hover:text-white rounded-full font-semibold transition-all duration-300 hover:scale-105 flex items-center space-x-2 group"> -->
+                            <!-- <i class="fas fa-code group-hover:scale-110 transition-transform duration-300"></i> -->
+                            <!-- <span>View Code</span> -->
+                            <!-- </button> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="sticky top-0 h-screen flex flex-col items-center justify-center bg-gradient-to-br from-green-900 via-emerald-900 to-gray-900">
+
+                <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center relative z-10">
+                    <!-- Project Preview -->
+                    <div class="project-preview group cursor-pointer order-2 lg:order-1">
+                        <div
+                            class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary to-orange-600 p-8 transform group-hover:scale-105 transition-all duration-500 shadow-2xl hover:shadow-primary/30">
+                            <img src="assets/fkb.png" />
+                        </div>
+                    </div>
+
+                    <!-- Project Details -->
+                    <div class="project-details space-y-6 order-1 lg:order-2">
+                        <div class="space-y-4">
+                            <div class="inline-block px-4 py-2 text-green-400 rounded-full text-sm font-semibold">
+                                Website
+                            </div>
+                            <h3 class="text-4xl md:text-5xl font-bold text-white leading-tight">
+                                Kosovo Federation of
+                                <span class="block text-green-400">Billards</span>
+                            </h3>
+                            <p class="text-xl text-gray-300 leading-relaxed">
+                                Official federation website featuring tournament schedules, player rankings, billiards
+                                news,
+                                event management, and comprehensive information about billiards sports in Kosovo.
+                            </p>
+                        </div>
+                        <!-- Action Buttons -->
+                        <div class="flex space-x-4"> <button
+                                onclick="window.open('https://fkb-rks.org/en/home/', '_blank')"
+                                class="px-8 py-3 bg-green-500 hover:bg-green-600 text-white rounded-full font-semibold transition-all duration-300 hover:scale-105 flex items-center space-x-2 group">
+                                <i
+                                    class="fas fa-external-link-alt group-hover:translate-x-1 transition-transform duration-300"></i>
+                                <span>View Live</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="sticky top-0 h-screen flex flex-col items-center justify-center bg-gradient-to-br from-blue-900 via-indigo-900 to-gray-900">
+
+                <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center relative z-10">
+                    <!-- Project Preview -->
+                    <div class="project-preview group cursor-pointer">
+                        <div
+                            class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary to-orange-600 p-8 transform group-hover:scale-105 transition-all duration-500 shadow-2xl hover:shadow-primary/30">
+                            <img src="assets/4tech.png" />
+                        </div>
+                    </div>
+
+                    <!-- Project Details -->
+                    <div class="project-details space-y-6">
+                        <div class="space-y-4">
+                            <div class="inline-block px-4 py-2 text-blue-400 rounded-full text-sm font-semibold">
+                                Website
+                            </div>
+                            <h3 class="text-4xl md:text-5xl font-bold text-white leading-tight">
+                                4-Tech
+                            </h3>
+                            <p class="text-xl text-gray-300 leading-relaxed">
+                                Modern technology solutions company website featuring innovative software products,
+                                IT consulting services, system integration solutions, and digital transformation
+                                expertise
+                                for businesses across various industries.
+                            </p>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="flex space-x-4"> <button onclick="window.open('https://4-tech.eu/', '_blank')"
+                                class="px-8 py-3 bg-blue-500 hover:bg-blue-600 text-white rounded-full font-semibold transition-all duration-300 hover:scale-105 flex items-center space-x-2 group">
+                                <i
+                                    class="fas fa-external-link-alt group-hover:translate-x-1 transition-transform duration-300"></i>
+                                <span>View Live</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="sticky top-0 h-screen flex flex-col items-center justify-center bg-gradient-to-br from-slate-900 via-blue-900 to-gray-900">
+
+                <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center relative z-10">
+                    <!-- Project Preview -->
+                    <div class="project-preview group cursor-pointer order-2 lg:order-1">
+                        <div
+                            class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary to-orange-600 p-8 transform group-hover:scale-105 transition-all duration-500 shadow-2xl hover:shadow-primary/30">
+                            <img src="assets/businessclub.png" />
+                        </div>
+                    </div>
+
+                    <!-- Project Details -->
+                    <div class="project-details space-y-6 order-1 lg:order-2">
+                        <div class="space-y-4">
+                            <div class="inline-block px-4 py-2 text-slate-300 rounded-full text-sm font-semibold">
+                                Website
+                            </div>
+                            <h3 class="text-4xl md:text-5xl font-bold text-white leading-tight">
+                                The Business
+                                <span class="block text-slate-300"> Club</span>
+                            </h3>
+                            <p class="text-xl text-gray-300 leading-relaxed">
+                                Professional business networking platform featuring member directories, event
+                                management,
+                                networking opportunities, business resources, and exclusive community features for
+                                entrepreneurs and business professionals.
+                            </p>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="flex space-x-4"> <button
+                                onclick="window.open('https://businessclub-ks.com/', '_blank')"
+                                class="px-8 py-3 bg-slate-600 hover:bg-slate-700 text-white rounded-full font-semibold transition-all duration-300 hover:scale-105 flex items-center space-x-2 group">
+                                <i
+                                    class="fas fa-external-link-alt group-hover:translate-x-1 transition-transform duration-300"></i>
+                                <span>View Live</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="sticky top-0 h-screen flex flex-col items-center justify-center bg-gradient-to-br from-teal-900 via-cyan-900 to-gray-900">
+
+                <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center relative z-10">
+                    <!-- Project Preview -->
+                    <div class="project-preview group cursor-pointer">
+                        <div
+                            class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary to-orange-600 p-8 transform group-hover:scale-105 transition-all duration-500 shadow-2xl hover:shadow-primary/30">
+                            <img src="assets/harma-team.png" />
+                        </div>
+                    </div>
+
+                    <!-- Project Details -->
+                    <div class="project-details space-y-6">
+                        <div class="space-y-4">
+                            <div class="inline-block px-4 py-2 text-teal-400 rounded-full text-sm font-semibold">
+                                Website
+                            </div>
+                            <h3 class="text-4xl md:text-5xl font-bold text-white leading-tight">
+                                Harma
+                                <span class="block text-teal-400"> Team</span>
+                            </h3>
+                            <p class="text-xl text-gray-300 leading-relaxed">
+                                International recruitment and workforce solutions platform connecting skilled workers
+                                with European employers, featuring job matching, visa assistance, training programs,
+                                and comprehensive placement services.
+                            </p>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="flex space-x-4"> <button
+                                onclick="window.open('https://harmateam.eu/germany/de/heim/', '_blank')"
+                                class="px-8 py-3 bg-teal-500 hover:bg-teal-600 text-white rounded-full font-semibold transition-all duration-300 hover:scale-105 flex items-center space-x-2 group">
+                                <i
+                                    class="fas fa-external-link-alt group-hover:translate-x-1 transition-transform duration-300"></i>
+                                <span>View Live</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="sticky top-0 h-screen flex flex-col items-center justify-center bg-gradient-to-br from-purple-900 via-indigo-900 to-slate-900">
+
+                <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center relative z-10">
+                    <!-- Project Preview -->
+                    <div class="project-preview group cursor-pointer order-2 lg:order-1">
+                        <div
+                            class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary to-orange-600 p-8 transform group-hover:scale-105 transition-all duration-500 shadow-2xl hover:shadow-primary/30">
+                            <img src="assets/2-tech.png" />
+                        </div>
+                    </div>
+
+                    <!-- Project Details -->
+                    <div class="project-details space-y-6 order-1 lg:order-2">
+                        <div class="space-y-4">
+                            <div class="inline-block px-4 py-2 text-purple-400 rounded-full text-sm font-semibold">
+                                Website
+                            </div>
+                            <h3 class="text-4xl md:text-5xl font-bold text-white leading-tight">
+                                2-Tech
+                            </h3>
+                            <p class="text-xl text-gray-300 leading-relaxed">
+                                Advanced logistics and transportation management platform featuring real-time GPS
+                                tracking,
+                                fleet management, route optimization, delivery scheduling, and comprehensive analytics
+                                for efficient supply chain operations.
+                            </p>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="flex space-x-4"> <button
+                                onclick="window.open('https://www.2tech-ks.com/', '_blank')"
+                                class="px-8 py-3 bg-purple-500 hover:bg-purple-600 text-white rounded-full font-semibold transition-all duration-300 hover:scale-105 flex items-center space-x-2 group">
+                                <i
+                                    class="fas fa-external-link-alt group-hover:translate-x-1 transition-transform duration-300"></i>
+                                <span>View Live</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section class="py-20 bg-dark relative overflow-hidden">
+        <!-- Floating Background Elements -->
+        <div class="absolute inset-0 overflow-hidden pointer-events-none">
+            <div class="absolute top-20 left-20 w-32 h-32 bg-primary/3 rounded-full blur-3xl animate-float"></div>
+            <div class="absolute bottom-20 right-20 w-48 h-48 bg-primary/2 rounded-full blur-3xl animate-floatReverse">
+            </div>
+            <div class="absolute top-1/2 left-1/3 w-24 h-24 bg-primary/4 rounded-full blur-2xl animate-morphBlob"></div>
+
+            <!-- Animated Grid Pattern -->
+            <div class="absolute inset-0 opacity-5">
+                <div class="grid grid-cols-12 gap-4 h-full">
+                    <div class="bg-primary animate-pulse" style="animation-delay: 0.1s;"></div>
+                    <div class="bg-primary animate-pulse" style="animation-delay: 0.3s;"></div>
+                    <div class="bg-primary animate-pulse" style="animation-delay: 0.5s;"></div>
+                    <div class="bg-primary animate-pulse" style="animation-delay: 0.7s;"></div>
+                    <div class="bg-primary animate-pulse" style="animation-delay: 0.9s;"></div>
+                    <div class="bg-primary animate-pulse" style="animation-delay: 1.1s;"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center mb-16 fade-in-section">
+                <span class="text-primary font-semibold text-lg">04</span>
+                <h2
+                    class="text-4xl md:text-5xl font-bold mb-6 hover:text-primary transition-colors duration-300 cursor-pointer">
+                    Technologies
+                </h2>
+                <h3 class="text-2xl font-bold mb-6 relative">
+                    <span class="relative z-10">Development stack</span>
+                </h3>
+                <p class="text-gray-300 max-w-2xl mx-auto hover:text-white transition-colors duration-300">
+                    Cutting-edge technologies we use to build exceptional digital experiences
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8">
+                <div class="tech-card group text-center fade-in-section cursor-pointer" style="animation-delay: 0.1s;">
+                    <div
+                        class="relative bg-gray-800/50 backdrop-blur-sm rounded-2xl p-6 border border-gray-700 hover:border-orange-500 transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:shadow-orange-500/20">
+                        <!-- Animated Background -->
+                        <div
+                            class="absolute inset-0 bg-gradient-to-br from-orange-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-2xl">
+                        </div>
+
+                        <!-- Tech Icon -->
+                        <div class="relative z-10 mb-4">
+                            <i
+                                class="fab fa-html5 text-4xl text-orange-500 mb-2 transform group-hover:scale-110 group-hover:rotate-12 transition-all duration-500"></i>
+                            <div
+                                class="w-12 h-1 bg-orange-500/30 mx-auto rounded-full group-hover:bg-orange-500 transition-colors duration-500">
+                            </div>
+                        </div>
+
+                        <h4
+                            class="text-white font-semibold mb-2 group-hover:text-orange-400 transition-colors duration-300">
+                            HTML5</h4>
+                        <p class="text-gray-400 text-sm group-hover:text-gray-300 transition-colors duration-300">Markup
+                        </p>
+
+                        <!-- Hover Progress Bar -->
+                        <div
+                            class="absolute bottom-0 left-0 h-1 bg-orange-500 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left rounded-b-2xl">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CSS3 -->
+                <div class="tech-card group text-center fade-in-section cursor-pointer" style="animation-delay: 0.2s;">
+                    <div
+                        class="relative bg-gray-800/50 backdrop-blur-sm rounded-2xl p-6 border border-gray-700 hover:border-blue-500 transition-all duration-500 hover:scale-105  hover:shadow-2xl hover:shadow-blue-500/20">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-br from-blue-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-2xl">
+                        </div>
+
+                        <div class="relative z-10 mb-4">
+                            <i
+                                class="fab fa-css3-alt text-4xl text-blue-500 mb-2 transform group-hover:scale-110 group-hover:rotate-12 transition-all duration-500"></i>
+                            <div
+                                class="w-12 h-1 bg-blue-500/30 mx-auto rounded-full group-hover:bg-blue-500 transition-colors duration-500">
+                            </div>
+                        </div>
+
+                        <h4
+                            class="text-white font-semibold mb-2 group-hover:text-blue-400 transition-colors duration-300">
+                            CSS3</h4>
+                        <p class="text-gray-400 text-sm group-hover:text-gray-300 transition-colors duration-300">
+                            Styling</p>
+
+                        <div
+                            class="absolute bottom-0 left-0 h-1 bg-blue-500 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left rounded-b-2xl">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Angular -->
+                <div class="tech-card group text-center fade-in-section cursor-pointer" style="animation-delay: 0.3s;">
+                    <div
+                        class="relative bg-gray-800/50 backdrop-blur-sm rounded-2xl p-6 border border-gray-700 hover:border-red-500 transition-all duration-500 hover:scale-105  hover:shadow-2xl hover:shadow-red-500/20">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-br from-red-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-2xl">
+                        </div>
+
+                        <div class="relative z-10 mb-4">
+                            <i
+                                class="fab fa-angular text-4xl text-red-500 mb-2 transform group-hover:scale-110 group-hover:rotate-12 transition-all duration-500"></i>
+                            <div
+                                class="w-12 h-1 bg-red-500/30 mx-auto rounded-full group-hover:bg-red-500 transition-colors duration-500">
+                            </div>
+                        </div>
+
+                        <h4
+                            class="text-white font-semibold mb-2 group-hover:text-red-400 transition-colors duration-300">
+                            Angular</h4>
+                        <p class="text-gray-400 text-sm group-hover:text-gray-300 transition-colors duration-300">
+                            Frontend
+                        </p>
+
+                        <div
+                            class="absolute bottom-0 left-0 h-1 bg-red-500 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left rounded-b-2xl">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- React -->
+                <div class="tech-card group text-center fade-in-section cursor-pointer" style="animation-delay: 0.4s;">
+                    <div
+                        class="relative bg-gray-800/50 backdrop-blur-sm rounded-2xl p-6 border border-gray-700 hover:border-blue-400 transition-all duration-500 hover:scale-105  hover:shadow-2xl hover:shadow-blue-400/20">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-br from-blue-400/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-2xl">
+                        </div>
+
+                        <div class="relative z-10 mb-4">
+                            <i
+                                class="fab fa-react text-4xl text-blue-400 mb-2 transform group-hover:scale-110 group-hover:rotate-180 transition-all duration-700"></i>
+                            <div
+                                class="w-12 h-1 bg-blue-400/30 mx-auto rounded-full group-hover:bg-blue-400 transition-colors duration-500">
+                            </div>
+                        </div>
+
+                        <h4
+                            class="text-white font-semibold mb-2 group-hover:text-blue-300 transition-colors duration-300">
+                            React</h4>
+                        <p class="text-gray-400 text-sm group-hover:text-gray-300 transition-colors duration-300">
+                            Frontend</p>
+
+                        <div
+                            class="absolute bottom-0 left-0 h-1 bg-blue-400 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left rounded-b-2xl">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- .NET -->
+                <div class="tech-card group text-center fade-in-section cursor-pointer" style="animation-delay: 0.5s;">
+                    <div
+                        class="relative bg-gray-800/50 backdrop-blur-sm rounded-2xl p-6 border border-gray-700 hover:border-purple-500 transition-all duration-500 hover:scale-105  hover:shadow-2xl hover:shadow-purple-500/20">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-br from-purple-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-2xl">
+                        </div>
+
+                        <div class="relative z-10 mb-4">
+                            <i
+                                class="fab fa-microsoft text-4xl text-purple-500 mb-2 transform group-hover:scale-110 group-hover:rotate-12 transition-all duration-500"></i>
+                            <div
+                                class="w-12 h-1 bg-purple-500/30 mx-auto rounded-full group-hover:bg-purple-500 transition-colors duration-500">
+                            </div>
+                        </div>
+
+                        <h4
+                            class="text-white font-semibold mb-2 group-hover:text-purple-400 transition-colors duration-300">
+                            .NET</h4>
+                        <p class="text-gray-400 text-sm group-hover:text-gray-300 transition-colors duration-300">
+                            Backend</p>
+
+                        <div
+                            class="absolute bottom-0 left-0 h-1 bg-purple-500 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left rounded-b-2xl">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Database -->
+                <div class="tech-card group text-center fade-in-section cursor-pointer" style="animation-delay: 0.6s;">
+                    <div
+                        class="relative bg-gray-800/50 backdrop-blur-sm rounded-2xl p-6 border border-gray-700 hover:border-primary transition-all duration-500 hover:scale-105  hover:shadow-2xl hover:shadow-primary/20">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-2xl">
+                        </div>
+
+                        <div class="relative z-10 mb-4">
+                            <i
+                                class="fas fa-database text-4xl text-primary mb-2 transform group-hover:scale-110 group-hover:rotate-12 transition-all duration-500"></i>
+                            <div
+                                class="w-12 h-1 bg-primary/30 mx-auto rounded-full group-hover:bg-primary transition-colors duration-500">
+                            </div>
+                        </div>
+
+                        <h4
+                            class="text-white font-semibold mb-2 group-hover:text-primary transition-colors duration-300">
+                            Database</h4>
+                        <p class="text-gray-400 text-sm group-hover:text-gray-300 transition-colors duration-300">
+                            Storage</p>
+
+                        <div
+                            class="absolute bottom-0 left-0 h-1 bg-primary transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left rounded-b-2xl">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-900 relative overflow-hidden">
+        <!-- Floating Background Elements -->
+        <div class="absolute inset-0 overflow-hidden pointer-events-none">
+            <div class="absolute top-20 left-20 w-40 h-40 bg-primary/5 rounded-full blur-3xl animate-float"></div>
+            <div class="absolute bottom-20 right-20 w-56 h-56 bg-primary/3 rounded-full blur-3xl animate-floatReverse">
+            </div>
+            <div class="absolute top-1/2 left-1/3 w-32 h-32 bg-primary/4 rounded-full blur-2xl animate-morphBlob"></div>
+
+            <!-- Animated Particles -->
+            <div class="absolute top-32 left-1/4 w-3 h-3 bg-primary/20 rounded-full animate-particle"></div>
+            <div class="absolute top-64 right-1/4 w-2 h-2 bg-primary/30 rounded-full animate-particle"
+                style="animation-delay: -2s;"></div>
+            <div class="absolute bottom-32 left-2/3 w-4 h-4 bg-primary/15 rounded-full animate-particle"
+                style="animation-delay: -4s;"></div>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center mb-16 fade-in-section">
+                <span class="text-primary font-semibold text-lg">05</span>
+                <h2
+                    class="text-4xl md:text-5xl font-bold mb-6 hover:text-primary transition-colors duration-300 cursor-pointer">
+                    Contact Us
+                </h2>
+                <h3 class="text-2xl font-bold mb-6 relative">
+                    <span class="relative z-10">Let's talk</span>
+                </h3>
+                <p class="text-gray-300 max-w-2xl mx-auto hover:text-white transition-colors duration-300">
+                    Ready to start your next project? Get in touch with us and let's create something amazing together.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Interactive Call to Action -->
+                <div class="fade-in-section">
+                    <div
+                        class="relative bg-gradient-to-br from-primary/10 to-orange-600/5 rounded-3xl p-8 border border-primary/20">
+                        <!-- Animated Background Pattern -->
+
+                        <div class="relative z-10 text-center">
+                            <div class="mb-6">
+                                <div
+                                    class="w-20 h-20 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 group-hover:rotate-12 transition-all duration-500">
+                                    <i class="fas fa-rocket text-primary text-3xl group-hover:animate-bounce"></i>
+                                </div>
+                                <h3
+                                    class="text-3xl font-bold text-white mb-4 group-hover:text-primary transition-colors duration-300">
+                                    Ready to Launch?
+                                </h3>
+                                <p
+                                    class="text-gray-300 text-lg mb-6 group-hover:text-gray-200 transition-colors duration-300">
+                                    Transform your ideas into digital reality. Let's build something extraordinary
+                                    together.
+                                </p>
+
+                                <!-- Interactive Pointer Message -->
+                                <div
+                                    class="relative bg-gray-800/30 rounded-2xl p-4 border border-gray-600 hover:border-primary/50 transition-all duration-500 mb-6 group/pointer">
+                                    <div class="flex items-center justify-center space-x-3">
+                                        <div class="flex items-center space-x-2">
+                                            <i class="fas fa-hand-point-right text-primary animate-pulse"></i>
+                                            <span
+                                                class="text-sm text-gray-300 group-hover/pointer:text-white transition-colors duration-300">
+                                                Reach out via
+                                            </span>
+                                        </div>
+
+                                        <!-- Animated Arrow to Phone -->
+                                        <div class="flex items-center space-x-1">
+                                            <div
+                                                class="contact-pointer phone-pointer flex items-center space-x-1 px-3 py-1 bg-primary/10 rounded-full border border-primary/30 transition-all duration-300 cursor-pointer">
+                                                <i class="fas fa-phone text-primary text-xs"></i>
+                                                <span class="text-xs text-primary font-semibold">Phone</span>
+                                            </div>
+
+                                            <span class="text-gray-400 text-sm">or</span>
+
+                                            <!-- Animated Arrow to Email -->
+                                            <div
+                                                class="contact-pointer email-pointer flex items-center space-x-1 px-3 py-1 bg-primary/10 rounded-full border border-primary/30 transition-all duration-300 cursor-pointer">
+                                                <i class="fas fa-envelope text-primary text-xs"></i>
+                                                <span class="text-xs text-primary font-semibold">Email</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Animated Connection Lines -->
+                                    <div
+                                        class="absolute top-full left-1/2 transform -translate-x-1/2 pointer-events-none">
+                                        <!-- Phone Connection Line -->
+                                        <div
+                                            class="phone-line absolute top-2 -left-16 w-8 h-16 opacity-0 transition-opacity duration-500">
+                                        </div>
+
+                                        <!-- Email Connection Line -->
+                                        <div
+                                            class="email-line absolute top-2 left-8 w-8 h-16 opacity-0 transition-opacity duration-500">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Hover Glow Effect -->
+                        <div
+                            class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-3xl">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Enhanced Contact Info -->
+                <div class="fade-in-section">
+                    <div class="space-y-6">
+                        <!-- Phone Card -->
+                        <div
+                            class="contact-card group bg-gray-800/50 backdrop-blur-sm rounded-2xl p-6 border border-gray-700 hover:border-primary transition-all duration-500 hover:scale-105 cursor-pointer relative overflow-hidden">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            </div>
+                            <div class="flex items-center space-x-4 relative z-10">
+                                <div
+                                    class="w-16 h-16 bg-primary/20 rounded-2xl flex items-center justify-center group-hover:scale-110 group-hover:rotate-12 transition-all duration-500">
+                                    <i class="fas fa-phone text-primary text-xl group-hover:animate-pulse"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <h4
+                                        class="font-semibold text-white mb-1 group-hover:text-primary transition-colors duration-300">
+                                        Phone</h4>
+                                    <p class="text-gray-300 group-hover:text-gray-200 transition-colors duration-300">
+                                        +383 49 87 86 85</p>
+                                    <div
+                                        class="w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-500 mt-2">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Email Card -->
+                        <div
+                            class="contact-card group bg-gray-800/50 backdrop-blur-sm rounded-2xl p-6 border border-gray-700 hover:border-primary transition-all duration-500 hover:scale-105 cursor-pointer relative overflow-hidden">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            </div>
+                            <div class="flex items-center space-x-4 relative z-10">
+                                <div
+                                    class="w-16 h-16 bg-primary/20 rounded-2xl flex items-center justify-center group-hover:scale-110 group-hover:rotate-12 transition-all duration-500">
+                                    <i class="fas fa-envelope text-primary text-xl group-hover:animate-bounce"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <h4
+                                        class="font-semibold text-white mb-1 group-hover:text-primary transition-colors duration-300">
+                                        Email</h4>
+                                    <p class="text-gray-300 group-hover:text-gray-200 transition-colors duration-300">
+                                        info@kreahub.net</p>
+                                    <div
+                                        class="w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-500 mt-2">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Location Card -->
+                        <div
+                            class="contact-card group bg-gray-800/50 backdrop-blur-sm rounded-2xl p-6 border border-gray-700 hover:border-primary transition-all duration-500 hover:scale-105 cursor-pointer relative overflow-hidden">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            </div>
+                            <div class="flex items-center space-x-4 relative z-10">
+                                <div
+                                    class="w-16 h-16 bg-primary/20 rounded-2xl flex items-center justify-center group-hover:scale-110 group-hover:rotate-12 transition-all duration-500">
+                                    <i class="fas fa-map-marker-alt text-primary text-xl group-hover:animate-pulse"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <h4
+                                        class="font-semibold text-white mb-1 group-hover:text-primary transition-colors duration-300">
+                                        Address</h4>
+                                    <p class="text-gray-300 group-hover:text-gray-200 transition-colors duration-300">13
+                                        Fifth Avenue, NY 10160</p>
+                                    <div
+                                        class="w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-500 mt-2">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Enhanced Social Links -->
+                    <div class="mt-12">
+                        <h4 class="font-semibold mb-6 text-center lg:text-left">Connect With Us</h4>
+                        <div class="flex justify-center lg:justify-start space-x-4">
+                            <a href="https://www.facebook.com/kreahub.net" target="_blank"
+                                class="social-link group w-14 h-14 bg-gray-800/80 backdrop-blur-sm rounded-2xl flex items-center justify-center hover:bg-primary hover:scale-110 transition-all duration-500 border border-gray-700 hover:border-primary relative overflow-hidden">
+                                <i
+                                    class="fab fa-facebook-f text-white group-hover:scale-110 transition-transform duration-300"></i>
+                                <div
+                                    class="absolute inset-0 bg-blue-600/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl">
+                                </div>
+                            </a>
+                            <a href="https://www.instagram.com/kreahub/" target="_blank"
+                                class="social-link group w-14 h-14 bg-gray-800/80 backdrop-blur-sm rounded-2xl flex items-center justify-center hover:bg-primary hover:scale-110 transition-all duration-500 border border-gray-700 hover:border-primary relative overflow-hidden">
+                                <i
+                                    class="fab fa-instagram text-white group-hover:scale-110 transition-transform duration-300"></i>
+                                <div
+                                    class="absolute inset-0 bg-pink-600/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl">
+                                </div>
+                            </a>
+                            <a href="https://www.linkedin.com/company/krea-hub/" target="_blank"
+                                class="social-link group w-14 h-14 bg-gray-800/80 backdrop-blur-sm rounded-2xl flex items-center justify-center hover:bg-primary hover:scale-110 transition-all duration-500 border border-gray-700 hover:border-primary relative overflow-hidden">
+                                <i
+                                    class="fab fa-linkedin-in text-white group-hover:scale-110 transition-transform duration-300"></i>
+                                <div
+                                    class="absolute inset-0 bg-blue-700/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl">
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark border-t border-gray-800 py-12">
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <div class="text-2xl font-bold gradient-text mb-4">KREAHUB</div>
+                <p class="text-gray-300 mb-6">Providing creative ideas for your business</p>
+                <p class="text-gray-500 text-sm">
+                    Copyright © 2025 - Powered by KREAHUB
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="assets/script.js"></script>
+</body>
+
+</html>
